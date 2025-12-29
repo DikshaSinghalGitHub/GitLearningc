@@ -1,5 +1,5 @@
 public with sharing class GitLearning {
-    public Integer addTwoNumbers(Integer num1, Integer num2) {
-        return num1 + num2;
+    public Integer addThreeNumbers(Integer num1, Integer num2,Integer num3) {
+        return num1 + num2+num3;
     }
 }
